@@ -31,8 +31,8 @@
        <div class="projectsDiv">
         <ul>
           <li>
-            <h3><a href="https://www.carforo.com">CarForo</a>, an Angular/Flask web app that connects consumers with car dealerships to negotiate car purchases online (team of 4). Worked across AngularJS, Python Flask backend REST API and features like Facebook posting to pages using Facebook SDK. </h3>
-            <a href="https://www.carforo.com" target="_blank"><img src="_images/carforo.png"></a>   
+            <h3>CarForo, an Angular/Flask web app that connects consumers with car dealerships to negotiate car purchases online (team of 4). Worked across AngularJS, Python Flask backend REST API and features like Facebook posting to pages using Facebook SDK. </h3>
+          <img src="_images/carforo.png"> 
           </li>
         </ul>
       </div>
@@ -41,7 +41,7 @@
       <div class="projectsDiv">
         <ul>
           <li>
-            <h3>Helping non-profit organization (<a href="http://www.ourgoods.org">Ourgoods.org</a>) by rebuilding their Admin CMS interface through Rails migrations, model/database manipulation</h3>
+            <h3>Helping non-profit organization (Ourgoods.org) by rebuilding their Admin CMS interface through Rails migrations, model/database manipulation</h3>
             <br>
             <a href="_images/ourgoods1.png" target="_blank"><img src="_images/ourgoods1.png"></a> 
             <a href="_images/ourgoods2.png" target="_blank"><img src="_images/ourgoods2.png"></a>
