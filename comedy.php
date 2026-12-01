@@ -30,15 +30,15 @@
 			<div>
 
 			<h3>Terry's comedy style is versatile across traditional setup-punchline, dark humor, alt comedy, musical comedy and prop comedy.</h3>
-			<p>My comedy inspirations include Todd Barry, Bill Hicks, Mitch Hedberg, Demetri Martin, Anthony Jeselnik, John Mulaney, Richard Pryor, Louis CK, Kevin Hart, Dave Chapelle, Garry Shandling, Andy Kaufman, Steve Martin and more.</p>
+			<p>My favorite comedy inspirations are Todd Barry, Bill Hicks, Mitch Hedberg, Richard Pryor, Louis CK, Kevin Hart, Dave Chapelle, Garry Shandling, Andy Kaufman, Steve Martin, Robin Williams, George Carlin, Demetri Martin, Anthony Jeselnik, John Mulaney and Nikki Glaser.</p>
 
 			<h1>Credits & Club Appearances</h1>
 
 			<ul>
 
 				<li>Asheville Comedy Festival 2026</li>
+				<iframe width="560" height="315" src="https://www.youtube.com/embed/rTDomiy8J9k?si=ucq-M5Muc6Z3CsAQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 				
-
 				<li>Burbank Comedy Festival 2024,2025 - Best of Fest</li>
 				<iframe width="560" height="315" src="https://www.youtube.com/embed/g0Fxndh32Hg?si=PBKQUkfiEzSaCGen" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 				<li>Three Clubs Lounge (Los Angeles) 2025</li>
